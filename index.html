@@ -1,1 +1,74 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="LIMITFORGE — Your personal multi-AI workspace">
+  <title>LIMITFORGE</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">LF</div>
+        <div>
+          <h1>LIMITFORGE</h1>
+          <p>YOUR AI WORKSPACE</p>
+        </div>
+      </div>
+      <button id="settingsBtn" class="icon-btn" aria-label="Settings">⚙</button>
+    </header>
+
+    <main>
+      <section class="welcome">
+        <p class="eyebrow">WORKSPACE</p>
+        <h2>Forge your next idea.</h2>
+        <p>Organize projects. Preserve context. Continue anywhere.</p>
+      </section>
+
+      <section class="stats">
+        <div class="stat-card">
+          <span>PROJECTS</span>
+          <strong id="projectCount">0</strong>
+        </div>
+        <div class="stat-card">
+          <span>CHECKPOINTS</span>
+          <strong id="checkpointCount">0</strong>
+        </div>
+      </section>
+
+      <section class="section-heading">
+        <h2>Your Projects</h2>
+        <button id="newProjectBtn" class="primary-btn">+ New Project</button>
+      </section>
+
+      <section id="projectList" class="project-list">
+        <div class="empty-state">
+          <div class="empty-icon">◇</div>
+          <h3>No projects yet</h3>
+          <p>Create your first project to get started.</p>
+        </div>
+      </section>
+
+      <section class="section-heading">
+        <h2>AI Connections</h2>
+      </section>
+
+      <section class="ai-grid">
+        <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT <span>↗</span></a>
+        <a href="https://chat.deepseek.com/" target="_blank" rel="noopener">DeepSeek <span>↗</span></a>
+        <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini <span>↗</span></a>
+      </section>
+
+      <footer>LIMITFORGE · YOUR WORK, YOUR CONTEXT.</footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
