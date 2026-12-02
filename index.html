@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080d18">
-  <meta name="description" content="LIMITFORGE — Your personal multi-AI workspace">
+  <meta name="description" content="LIMITFORGE - Your personal multi-AI workspace">
   <title>LIMITFORGE</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css">
@@ -20,7 +20,10 @@
           <p>YOUR AI WORKSPACE</p>
         </div>
       </div>
-      <button id="settingsBtn" class="icon-btn" aria-label="Settings">⚙</button>
+      <div class="header-actions">
+        <button id="helpBtn" class="icon-btn" aria-label="Help">?</button>
+        <button id="settingsBtn" class="icon-btn" aria-label="Settings">⚙</button>
+      </div>
     </header>
 
     <main>
@@ -29,6 +32,15 @@
         <h2>Forge your next idea.</h2>
         <p>Organize projects. Preserve context. Continue anywhere.</p>
       </section>
+
+      <button id="quickGuideBtn" class="guide-banner">
+        <span class="guide-symbol">ⓘ</span>
+        <span>
+          <strong>New to LIMITFORGE?</strong>
+          <small>Open the beginner's guide and learn how everything works.</small>
+        </span>
+        <span>→</span>
+      </button>
 
       <section class="stats">
         <div class="stat-card">
@@ -56,19 +68,30 @@
 
       <section class="section-heading">
         <h2>AI Connections</h2>
+        <button class="text-btn" data-help="connections">ⓘ Guide</button>
       </section>
 
       <section class="ai-grid">
-        <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT <span>↗</span></a>
-        <a href="https://chat.deepseek.com/" target="_blank" rel="noopener">DeepSeek <span>↗</span></a>
-        <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini <span>↗</span></a>
+        <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT ↗</a>
+        <a href="https://chat.deepseek.com/" target="_blank" rel="noopener">DeepSeek ↗</a>
+        <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini ↗</a>
       </section>
 
       <footer>LIMITFORGE · YOUR WORK, YOUR CONTEXT.</footer>
     </main>
   </div>
 
+  <div id="helpModal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="helpTitle">LIMITFORGE Help</h2>
+        <button id="closeHelpBtn" class="icon-btn" aria-label="Close">×</button>
+      </div>
+      <div id="helpContent" class="help-content"></div>
+      <button id="helpDoneBtn" class="primary-btn full-btn">Got it</button>
+    </div>
+  </div>
+
   <script src="app.js"></script>
 </body>
 </html>
-
